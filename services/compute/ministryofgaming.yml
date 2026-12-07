@@ -1,0 +1,50 @@
+name: Ministry of Gaming
+slug: ministryofgaming
+category: compute
+status: active
+website: https://www.ministryofgaming.com/hosts
+description: >
+  Ministry of Gaming lets players stream games from a host's Windows 11
+  Enterprise PC. Hosts set their hourly rate and availability and earn credits
+  for time players actually use the machine. The host calculator estimates
+  payouts before electricity and other operating costs. Setup requires a
+  GeForce RTX 30-series or newer, a Ryzen 5 5600 or Core i5-12400F equivalent,
+  16 GB RAM, a dedicated empty 1 TB SSD and a compatible Shelly smart plug.
+  MOG reviews each rig. Confirm IP eligibility with MOG before applying.
+short_description: Host a Windows gaming PC and earn credits for actual playtime
+
+docker:
+  image: ""
+  platforms: []
+  env: []
+  ports: []
+  volumes: []
+
+# https://help.ministryofgaming.com/hc/en-us/articles/31715216656925-PC-Requirements-for-Ministry-of-Gaming-Hosters
+# https://help.ministryofgaming.com/hc/en-us/articles/40873578714525-Is-Double-NAT-Supported
+requirements:
+  min_bandwidth: "100 Mbps down / 50 Mbps up over wired Ethernet"
+  gpu: true
+  min_storage: "1 TB dedicated empty SSD"
+  note: "Double NAT is unsupported. MOG does not specify a residential IP requirement."
+
+# https://help.ministryofgaming.com/hc/en-us/articles/40131558642077-How-Do-Credits-and-Payouts-Work
+payment:
+  methods: [paypal]
+  minimum_payout: "$100"
+  currency: USD
+  frequency: "On request"
+
+# https://help.ministryofgaming.com/hc/en-us/articles/39908565335325-How-to-Register-and-Set-Up-Your-Gaming-Rig
+cashout:
+  method: redirect
+  dashboard_url: "https://hosting.gaming.apponfly.com/"
+  min_amount: 100
+  currency: USD
+  notes: "Request a PayPal payout from the host account once the balance reaches 60,000 credits."
+
+platforms: [windows]
+
+collector:
+  type: manual
+  notes: "Check earned credits in the MOG hosting portal and record them manually."

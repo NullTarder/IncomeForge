@@ -99,6 +99,7 @@ GPU-intensive computing services. Requires compatible hardware.
 | [Flux](https://runonflux.io) | [Guide](docs/guides/flux.md) | ✅ | ❌ | 220GB | Crypto (FLUX) | Active |
 | [Golem Network](https://golem.network) | [Guide](docs/guides/golem.md) | ✅ | ❌ | 20GB | Crypto (GLM) | Active |
 | [io.net](https://io.net) | [Guide](docs/guides/ionet.md) | ✅ | ✅ | N/A | Crypto (IO) | Active |
+| [Ministry of Gaming](https://www.ministryofgaming.com/hosts) | [Guide](docs/guides/ministryofgaming.md) | Unspecified | ✅ | 1 TB SSD | PayPal | Active |
 | [Nosana](https://nosana.io) | [Guide](docs/guides/nosana.md) | ✅ | ✅ | 50GB | Crypto (NOS) | Active |
 | [Salad](https://salad.io) | [Guide](docs/guides/salad.md) | ✅ | ✅ | N/A | PayPal, Gift Cards | Active |
 | [Vast.ai](https://cloud.vast.ai/?ref_id=452772) | [Guide](docs/guides/vast-ai.md) | ✅ | ✅ | 100GB | Crypto, Bank Transfer | Active |
@@ -288,7 +289,7 @@ Services that were evaluated but are no longer listed in the catalog due to bein
 | Earnings dashboard | **Yes** | No | No | No | No |
 | Historical charts | **Yes** | No | No | No | No |
 | Multi-node fleet management | **Yes** | No | No | No | No |
-| Service catalog with guides | **49 services** | 17 | 8 | 14 | 8 |
+| Service catalog with guides | **50 services** | 17 | 8 | 14 | 8 |
 | Automated earnings collection | **13 collectors** | 0 | 0 | 0 | 0 |
 | Multi-arch (amd64 + arm64) | **Yes** | Yes | Yes | No | No |
 | Credential encryption | **Yes** | No | No | No | No |
